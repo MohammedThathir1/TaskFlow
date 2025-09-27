@@ -1,7 +1,158 @@
-TaskFlow: Full-Stack Task Management & Collaboration AppTaskFlow is a complete full-stack web application designed to help teams manage projects and tasks efficiently. It features a secure and scalable backend built with Spring Boot and a dynamic, responsive frontend built with React.js.The application provides a seamless user experience for creating projects, adding tasks, assigning them to team members, and tracking progress from "To-Do" to "Done."Key FeaturesSecure User Authentication: Safe registration and login system using Spring Security with JWT (JSON Web Tokens) for secure, stateless authentication.Project Management: Users can create, view, update, and delete projects.Task Management: Within each project, users can perform full CRUD (Create, Read, Update, Delete) operations on tasks.Status Tracking: Easily update the status of tasks (e.g., To-Do, In Progress, Completed).RESTful API: A well-structured and comprehensive REST API serves as the bridge between the frontend and backend.Responsive UI: A modern and intuitive user interface built with React.js and styled with Tailwind CSS, ensuring a great experience on any device.Tech Stack & ToolsThis project leverages a modern technology stack to deliver a robust and efficient application.AreaTechnologyBackendJava, Spring Boot, Spring Web, Spring Security, MavenFrontendReact.js, JavaScript, HTML5, CSS3, Tailwind CSSDatabaseMySQLAPIREST API, Postman (for testing)AuthJSON Web Tokens (JWT)DeploymentRender (Backend), Vercel (Frontend)Getting StartedTo get a local copy up and running, follow these simple steps.PrerequisitesJDK 17 or laterMaven 3.2+Node.js 14+ and npmMySQL ServerBackend SetupClone the repository:git clone [https://github.com/](https://github.com/)[YOUR_GITHUB_USERNAME]/[YOUR_REPO_NAME].git
-cd [YOUR_REPO_NAME]/backend
-Configure the database:Open src/main/resources/application.properties.Update the spring.datasource.url, spring.datasource.username, and spring.datasource.password properties to match your local MySQL configuration.Set your JWT secret key in app.jwt-secret.Run the Spring Boot application:mvn spring-boot:run
-The backend server will start on http://localhost:8080.Frontend SetupNavigate to the frontend directory:cd ../frontend
-Install NPM packages:npm install
-Start the React application:npm start
-The frontend development server will open at http://localhost:3000.API EndpointsThe backend exposes a set of RESTful endpoints for managing users, projects, and tasks.AuthenticationPOST /api/auth/register - Register a new user.POST /api/auth/login - Authenticate a user and receive a JWT.ProjectsGET /api/projects - Get all projects for the authenticated user.POST /api/projects - Create a new project.GET /api/projects/{projectId} - Get a single project by its ID.PUT /api/projects/{projectId} - Update an existing project.DELETE /api/projects/{projectId} - Delete a project.TasksGET /api/projects/{projectId}/tasks - Get all tasks for a specific project.POST /api/projects/{projectId}/tasks - Create a new task within a project.PUT /api/tasks/{taskId} - Update an existing task.DELETE /api/tasks/{taskId} - Delete a task.Made by Mohammed Thathir.
+\# TaskFlow 🚀  
+
+\*A full-stack project management and collaboration platform built with a React frontend and Spring Boot backend.\*  
+
+
+
+---
+
+
+
+\## 🎯 Overview  
+
+\*\*TaskFlow\*\* is a comprehensive web application designed to streamline project and task management for teams.  
+
+The platform combines a modern, responsive frontend with a powerful and secure backend to provide an \*\*intuitive and efficient user experience\*\* for all collaboration needs.  
+
+
+
+---
+
+
+
+\## ✨ Key Highlights  
+
+\- 🖥️ \*\*Responsive Design\*\* – Fully optimized for desktop, tablet, and mobile devices.  
+
+\- 🔐 \*\*Secure JWT Authentication\*\* – Role-based access and protected routes using stateless JWTs.  
+
+\- 📂 \*\*CRUD Full Project \& Task Management\*\* – Complete Create, Read, Update, and Delete functionality.  
+
+\- 🔄 \*\*Real-Time Status Updates\*\* – Track task progress seamlessly from \*"To-Do"\* to \*"Done."\*  
+
+\- 🔗 \*\*RESTful API Architecture\*\* – Clean, scalable, and well-documented API endpoints.  
+
+
+
+---
+
+
+
+\## ⚡ Features  
+
+
+
+\### 🎨 Frontend Features  
+
+\- ✅ \*\*Dynamic UI\*\* – Built with React Hooks and the Context API for efficient state management.  
+
+\- ✅ \*\*Protected Routes\*\* – Client-side routing with private routes for authenticated users.  
+
+\- ✅ \*\*Intuitive Forms\*\* – User-friendly forms for creating and editing projects and tasks.  
+
+\- ✅ \*\*Responsive Layout\*\* – Modern utility-first styling with Tailwind CSS for a seamless experience.  
+
+\- ✅ \*\*Instant Feedback\*\* – Real-time UI updates in response to user actions.  
+
+
+
+\### 🔧 Backend Features  
+
+\- 🔒 \*\*Spring Security\*\* – Comprehensive and robust authentication and authorization.  
+
+\- 🔑 \*\*Stateless JWT Authentication\*\* – Secure, token-based system for managing user sessions.  
+
+\- 🗄️ \*\*JPA/Hibernate Integration\*\* – Efficient and reliable ORM for database interactions.  
+
+\- 🔄 \*\*RESTful APIs\*\* – Well-structured endpoints for all resources (users, projects, tasks).  
+
+\- 📊 \*\*Data Validation\*\* – Server-side validation to ensure data integrity.  
+
+
+
+---
+
+
+
+\## 🛠️ Tech Stack  
+
+
+
+\### Frontend  
+
+\- ⚛️ React 18 – Modern UI library with hooks.  
+
+\- 🎨 Tailwind CSS – Utility-first CSS framework.  
+
+\- 🌐 React Router – Declarative, client-side routing.  
+
+\- 📡 Axios – Promise-based HTTP client for API calls.  
+
+\- 🗂️ Context API – Application-wide state management.  
+
+
+
+\### Backend  
+
+\- ☕ Spring Boot 3 – Java-based framework for creating microservices.  
+
+\- 🔒 Spring Security – For authentication and access control.  
+
+\- 🗄️ Spring Data JPA – Simplified data access layers.  
+
+\- 🛠️ Maven – Dependency management and build automation.  
+
+\- 💾 MySQL – Open-source relational database.  
+
+
+
+\### Development \& Deployment  
+
+\- 🌀 Git – Version control system.  
+
+\- 📬 Postman – API testing and development.  
+
+\- ▲ Vercel – Frontend deployment.  
+
+\- 🔧 Render – Backend and database hosting.  
+
+
+
+---
+
+
+
+\## 🚀 How to Use  
+
+
+
+\### For Users  
+
+1\. \*\*Register \& Login\*\* – Create a new account and log in to the platform.  
+
+2\. \*\*Create a Project\*\* – Start a new project to organize your work.  
+
+3\. \*\*Add Tasks\*\* – Populate your project with tasks (titles \& descriptions).  
+
+4\. \*\*Update Status\*\* – Move tasks through the workflow (\*To-Do → In Progress → Done\*).  
+
+5\. \*\*Manage Work\*\* – Edit or delete tasks and projects as needed.  
+
+
+
+---
+
+
+
+\## 📧 Contact  
+
+👤 \*\*Mohammed Thathir\*\*  
+
+📩 Email: \[mohammedthathir@gmail.com](mailto:mohammedthathir@gmail.com)  
+
+
+
+---
+
+
+
